@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
- const tracks=[{title:'태평무',artist:'한영숙류',src:'assets/taepyeong-web.mp3'},{title:'살풀이',artist:'한영숙류',src:'assets/salpuri-web.mp3'},{title:'승무',artist:'심화영류',src:'assets/seungmu.mp3'}];
+ const tracks=[{title:'태평무',artist:'한영숙류',src:'assets/taepyeong-web.mp3'},{title:'살풀이춤',artist:'한영숙류',src:'assets/salpuri-web.mp3'},{title:'승무',artist:'심화영류',src:'assets/seungmu.mp3'}];
  let saved={};try{saved=JSON.parse(sessionStorage.getItem('junggoje-music')||'{}');}catch{}
  const trackIds=tracks.map((_,i)=>i),validTrack=i=>Number.isInteger(i)&&i>=0&&i<tracks.length;
  function shuffle(values){const result=[...values];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}return result;}
