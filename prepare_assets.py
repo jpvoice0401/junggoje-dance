@@ -15,7 +15,7 @@ text = '\n\n'.join(f'===== PAGE {i+1} =====\n' + page.get_text(sort=True) for i,
 (research / 'pdf-text.txt').write_text(text, encoding='utf-8')
 for i, page in enumerate(doc):
     page.get_pixmap(matrix=pymupdf.Matrix(1.3, 1.3)).save(research / f'page-{i+1:02}.png')
-mapping = {'1.jpg':'hero', '태평무 1.jpg':'taepyeong', '태평무 5.jpg':'taepyeong-portrait', '태평무 6.jpg':'taepyeong-6', '살풀이 1.jpg':'salpuri', '살풀이 3.jpg':'salpuri-3', '살풀이 6.jpg':'salpuri-6', '승무 1.jpg':'seungmu', '승무 2.jpg':'seungmu-2', '염현주.jpg':'yeom', '이애리.jpg':'lee', '최혜진.jpg':'choi', '황지영.jpg':'hong-source', '무용가 단체사진.jpg':'dancers', '단체사진(이론가).jpg':'group', '염현주 홍지영 이애리 최혜진.jpg':'people', '중고제 포스터 인쇄-01.jpg':'poster-mono', '중고제 포스터 인쇄-02.jpg':'poster-color'}
+mapping = {'1.jpg':'hero', '태평무 1.jpg':'taepyeong', '태평무 5.jpg':'taepyeong-portrait', '태평무 6.jpg':'taepyeong-6', '살풀이 1.jpg':'salpuri', '살풀이 3.jpg':'salpuri-3', '살풀이 6.jpg':'salpuri-6', '승무 1.jpg':'seungmu', '승무 2.jpg':'seungmu-2', '염현주.jpg':'yeom', '이애리.jpg':'lee', '최혜진.jpg':'choi', '황지영.jpg':'hong-source', '무용가 단체사진.jpg':'dancers', '단체사진(이론가).jpg':'group', '염현주 홍지영 이애리 최혜진.jpg':'people', '중고제 포스터 인쇄-01.jpg':'poster-mono', '중고제 포스터 인쇄(최종)-02.jpg':'poster-final'}
 for original, name in mapping.items():
     im = ImageOps.exif_transpose(Image.open(src / original)).convert('RGB')
     im.thumbnail((1920, 2400))
