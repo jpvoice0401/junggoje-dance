@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "seosan-2026",
+      "title": "중고제 춤을 읽다",
+      "edition": "서산편",
+      "date": "2026-12-14",
+      "startTime": "19:00",
+      "timezone": "Asia/Seoul",
+      "region": "서산",
+      "venue": "서산시문화회관 소공연장",
+      "organizer": "중고제예무회",
+      "supporters": [
+        "한영숙춤보존회",
+        "중고제판소리문화진흥회",
+        "심화영승무보존회"
+      ],
+      "contact": "010-9328-7980",
+      "poster": "assets/poster-color.webp",
+      "summary": "춤의 역사, 명인의 예술, 전승의 계보를 읽는 서산의 무대. 한영숙류 태평무와 살풀이, 심화영류 승무를 만납니다.",
+      "presenter": "최혜진",
+      "participants": [
+        "홍지영",
+        "염현주",
+        "이애리",
+        "최혜진"
+      ],
+      "works": [
+        {
+          "name": "한영숙류 태평무",
+          "artist": "홍지영",
+          "audio": "assets/taepyeong-web.mp3",
+          "audioLabel": "태평무 공연용 제공 음원",
+          "sourcePage": 13,
+          "storyAnchor": "hong-story"
+        },
+        {
+          "name": "한영숙류 살풀이",
+          "artist": "염현주",
+          "audio": "assets/salpuri-web.mp3",
+          "audioLabel": "살풀이춤 제공 음원",
+          "sourcePage": 16,
+          "storyAnchor": "yeom-story"
+        },
+        {
+          "name": "심화영류 승무",
+          "artist": "이애리",
+          "audio": "assets/seungmu.mp3",
+          "audioLabel": "승무 발췌 제공 음원",
+          "sourcePage": 19,
+          "storyAnchor": "lee-story"
+        }
+      ],
+      "documents": [
+        {
+          "title": "중고제의 이야기와 춤의 전승",
+          "url": "index.html",
+          "pdf": "assets/programme.pdf",
+          "pageCount": 22,
+          "sourceSha256": "be120805a4d56c63547164cc4226ec0418681ba2a08fb8a0c817556facc89b6f",
+          "sourceRevisionDate": "2026-12-04"
+        }
+      ],
+      "photos": [
+        {
+          "src": "assets/taepyeong.webp",
+          "caption": "한영숙류 태평무 · 홍지영"
+        },
+        {
+          "src": "assets/salpuri-6.webp",
+          "caption": "한영숙류 살풀이 · 염현주"
+        },
+        {
+          "src": "assets/hero.webp",
+          "caption": "심화영류 승무 · 이애리"
+        },
+        {
+          "src": "assets/dancers.webp",
+          "caption": "서산편 출연 무용가"
+        },
+        {
+          "src": "assets/group.webp",
+          "caption": "진행·해설자와 출연 무용가"
+        },
+        {
+          "src": "assets/people.webp",
+          "caption": "함께하는 예인"
+        }
+      ],
+      "mediaNote": "이 기록에 수록된 사진과 음원은 공연 준비를 위해 제공된 자료입니다.",
+      "calendar": "assets/junggoje-seosan.ics",
+      "sourceNote": "일시·장소·출연·후원·문의는 제공된 공연 포스터 기준. 작품 및 계보는 제공 자료집 기준."
+    }
+  ]
+}

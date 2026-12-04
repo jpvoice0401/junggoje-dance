@@ -1,0 +1,8 @@
+research/*.png
+research/*.jpg
+research/*-reference.html
+research/*-reference.css
+__pycache__/
+node_modules/
+.DS_Store
+*.log

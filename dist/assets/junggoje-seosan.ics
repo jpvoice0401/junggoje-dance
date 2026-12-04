@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Junggoje//Dance Seosan//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:junggoje-seosan-20261214@junggoje-dance
+DTSTAMP:20261203T000000Z
+DTSTART:20261214T100000Z
+SUMMARY:중고제 춤을 읽다 — 서산편
+LOCATION:서산시문화회관 소공연장
+DESCRIPTION:한영숙류 태평무 홍지영\, 한영숙류 살풀이 염현주\, 심화영류 승무 이애리. 진행·해설 최혜진. 문의 010-9328-7980. 종료 시간은 별도 안내되지 않았습니다.
+END:VEVENT
+END:VCALENDAR
