@@ -18,7 +18,7 @@
       ],
       "contact": "010-9328-7980",
       "poster": "assets/poster-final.webp",
-      "summary": "춤의 역사, 명인의 예술, 전승의 계보를 읽는 서산의 무대. 한영숙류 태평무와 살풀이, 심화영류 승무를 만납니다.",
+      "summary": "춤의 역사, 명인의 예술, 전승의 계보를 읽는 서산의 무대. 한영숙류 태평무와 살풀이춤, 심화영류 승무를 만납니다.",
       "presenter": "최혜진",
       "participants": [
         "홍지영",
@@ -36,7 +36,7 @@
           "storyAnchor": "hong-story"
         },
         {
-          "name": "한영숙류 살풀이",
+          "name": "한영숙류 살풀이춤",
           "artist": "염현주",
           "audio": "assets/salpuri-web.mp3",
           "audioLabel": "살풀이춤 제공 음원",
@@ -69,7 +69,7 @@
         },
         {
           "src": "assets/salpuri-6.webp",
-          "caption": "한영숙류 살풀이 · 염현주"
+          "caption": "한영숙류 살풀이춤 · 염현주"
         },
         {
           "src": "assets/hero.webp",

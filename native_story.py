@@ -184,6 +184,7 @@ def compose_home(html,artists):
     html=html.replace('<a href="library.html">자료집 전문</a>','<a href="#junggoje">중고제</a><a href="#heritage">전승의 맥</a>')
     html=re.sub(r'<nav id="home-nav".*?</nav>','<nav id="home-nav" aria-label="주 메뉴"><a href="#junggoje">중고제</a><a href="#artists">예인</a><a href="#heritage">전승의 맥</a><a href="#visit">공연 안내</a><a href="archive.html">공연 기록</a></nav>',html,flags=re.S)
     planning_text=story.section([2]).replace('</h3>','</h3><p class="story-author">최혜진 교수</p>',1)
+    planning_text=planning_text.replace('전승의 계보</span>','전승의 계보</span><br>',1)
     planning_text=planning_text.replace('예술이 아니다.','예술이 아니다.<br>',1)
     presenter=f'<aside class="planning-presenter" aria-label="진행과 해설 최혜진"><img src="assets/choi.webp" alt="최혜진 교수" width="125" height="175" loading="lazy"><p class="presenter-role">진행 · 해설</p><h3>{story.profiles["최혜진"]["name"]}</h3>{story.profile("최혜진")}</aside>'
     planning=f'<section class="story-introduction" id="planning"><p class="story-kicker">춤을 읽는 시작</p>{presenter}{planning_text}</section>'
