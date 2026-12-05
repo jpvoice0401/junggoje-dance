@@ -9,6 +9,7 @@
 #sim-family>.story-figures>figure{min-width:0;margin:0}
 #sim-family>.story-figures img{width:100%;height:auto;aspect-ratio:3/4;max-height:none;object-fit:contain;object-position:center;background:#f3f3f3}
 @media(max-width:540px){#sim-family>.story-figures{gap:24px 16px}}
+#hong-story>.story-figures img{width:100%;height:auto;aspect-ratio:354/479;max-height:none;object-fit:cover;object-position:center}
 #yeom-story>.story-figures>figure{min-width:0;margin:0}
 #yeom-story>.story-figures>figure:nth-child(-n+2) img{width:100%;height:auto;aspect-ratio:546/814;max-height:none}
 #yeom-story>.story-figures>figure:first-child img{object-fit:cover;object-position:right center}
